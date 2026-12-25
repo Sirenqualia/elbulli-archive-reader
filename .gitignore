@@ -1,0 +1,17 @@
+**/pics/
+**/data/
+**/recipes.js
+**/elBulli-restored/
+*.dat
+*.swf
+*.flv
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.ico
+*.zip
+*.exe
+*.iso
+.DS_Store
+node_modules/
